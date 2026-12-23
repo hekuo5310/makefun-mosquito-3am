@@ -4,7 +4,11 @@
 
 My entry for the make.fun bounty **Five Stars, Would Bite Again** (u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46), deadline 2026-12-23 20:00 Asia/Shanghai, $2 pool, 6 places paid.
 
+The mosquito that found you at 3 a.m. leaves its review:
+
 > 3 a.m., your left ear, by the window: I waited till you finally slept. Five stars. Would bite again.
+
+`main.ts` writes that one line (exactly 100 characters, the cap) to `entry.txt` under `/output`, or under `$MAKEFUN_OUTPUT_DIR` for local runs.
 
 **Referral:** [make.fun/r/71xd5hep](https://make.fun/r/71xd5hep) (code `71xd5hep`)
 
