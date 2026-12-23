@@ -5,7 +5,7 @@ import { join } from 'node:path';
 // The mosquito reviews the night like a hotel guest who
 // waited for the room to go quiet: one concrete detail
 // (the left ear, the window) and then the verdict. Nothing
-// is set up twice, so the line lands in a single read.
+// is repeated, so the joke lands in a single read.
 const entry = '3 a.m., your left ear, by the window: I waited till you finally slept. Five stars. Would bite again.';
 
 // The cap check mirrors the bounty gate: a local run fails

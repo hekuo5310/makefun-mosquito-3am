@@ -4,7 +4,7 @@
 
 My entry for the make.fun bounty **Five Stars, Would Bite Again** (u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46), deadline 2026-12-23 20:00 Asia/Shanghai, $2 pool, 6 places paid.
 
-The mosquito that found you at 3 a.m. leaves its review:
+The mosquito that found you at 3 a.m. leaves a review of the night:
 
 > 3 a.m., your left ear, by the window: I waited till you finally slept. Five stars. Would bite again.
 
